@@ -8,7 +8,7 @@ import {BrowserRouter,Routes,Route} from 'react-router-dom'
  import Pagination from './components/pagination/pagination'
  import Shop from './components/Shopping_Cart/shop'
 
-
+import SearchwithDelay from './components/Custom_Debounce_hook/serchapi'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -19,7 +19,7 @@ function App() {
 
     <BrowserRouter>
     <Routes>
-
+<Route path='/search' element={<SearchwithDelay/>}/>     
     <Route path='/shop' element={<Shop/>}/>   
     <Route path='/pagination' element={<Pagination/>}/>       
    <Route path='/circle' element={<Circle/>}/>
