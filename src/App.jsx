@@ -1,0 +1,39 @@
+import { useState } from 'react'
+
+import {BrowserRouter,Routes,Route} from 'react-router-dom'
+ import Filter from './components/Search_filter_with_API_integration/filter'
+
+ import Todo from './components/Todo_app/todo'
+ import Circle from './components/circle/circle'
+ import Pagination from './components/pagination/pagination'
+ import Shop from './components/Shopping_Cart/shop'
+
+
+
+function App() {
+  const [count, setCount] = useState(0)
+
+  return (
+    <>
+<h1>wellcome homePage</h1>
+
+    <BrowserRouter>
+    <Routes>
+
+    <Route path='/shop' element={<Shop/>}/>   
+    <Route path='/pagination' element={<Pagination/>}/>       
+   <Route path='/circle' element={<Circle/>}/>
+   <Route path='/filter' element={<Filter/>}/>
+     <Route path='/todo' element={<Todo/>}/> 
+
+
+    </Routes>
+    
+    
+    
+    </BrowserRouter>
+    </>
+  )
+}
+
+export default App
