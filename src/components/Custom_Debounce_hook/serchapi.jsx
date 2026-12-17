@@ -13,7 +13,7 @@ const[user,setData]=useState([])
   .then(data=>setData(data.users))
   
    
- },[debouncevalue])
+ },[])
 const filterdata=user.filter((item)=>item.firstName.toLowerCase().includes(debouncevalue.toLowerCase()))
 
 
