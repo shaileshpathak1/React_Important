@@ -11,6 +11,7 @@ import {BrowserRouter,Routes,Route} from 'react-router-dom'
 import SearchwithDelay from './components/Custom_Debounce_hook/serchapi'
 import Counter from './components/Counter/counter'
 import Multiform from './components/Multiform/multiform'
+import Stopwatch from './components/Stopwatch/stopwatch'
 
 function App() {
  
@@ -22,7 +23,7 @@ function App() {
     <BrowserRouter>
     <Routes>
 
- <Route path='/form' element={<Multiform/>}/> 
+    <Route path='/form' element={<Multiform/>}/> 
     <Route path='/search' element={<SearchwithDelay/>}/>     
     <Route path='/shop' element={<Shop/>}/>   
     <Route path='/pagination' element={<Pagination/>}/>       
@@ -30,6 +31,7 @@ function App() {
     <Route path='/filter' element={<Filter/>}/>
     <Route path='/todo' element={<Todo/>}/> 
     <Route path='/counter' element={<Counter/>}/> 
+    <Route path='/stopwatch' element={<Stopwatch/>}/> 
 
 
     </Routes>
