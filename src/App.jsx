@@ -12,6 +12,8 @@ import SearchwithDelay from './components/Custom_Debounce_hook/serchapi'
 import Counter from './components/Counter/counter'
 import Multiform from './components/Multiform/multiform'
 import Stopwatch from './components/Stopwatch/stopwatch'
+import Callapi from './components/Api_Custom_hook/callapi'
+
 
 function App() {
  
@@ -22,7 +24,7 @@ function App() {
 
     <BrowserRouter>
     <Routes>
-
+       <Route path='/callapi' element={<Callapi/>}/>  
     <Route path='/form' element={<Multiform/>}/> 
     <Route path='/search' element={<SearchwithDelay/>}/>     
     <Route path='/shop' element={<Shop/>}/>   
