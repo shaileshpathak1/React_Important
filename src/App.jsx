@@ -14,7 +14,7 @@ import Multiform from './components/Multiform/multiform'
 import Stopwatch from './components/Stopwatch/stopwatch'
 import Callapi from './components/Api_Custom_hook/callapi'
 import Checkbox from './components/Checkbox_Select_All _Deselect All/checkbox'
-
+import Password from './components/toggle_password/password'
 
 function App() {
  
@@ -25,7 +25,7 @@ function App() {
 
     <BrowserRouter>
     <Routes>
-    
+    <Route path='/password' element={<Password/>}/>  
     <Route path='/checkbox' element={<Checkbox/>}/>  
     <Route path='/callapi' element={<Callapi/>}/>  
     <Route path='/form' element={<Multiform/>}/> 
